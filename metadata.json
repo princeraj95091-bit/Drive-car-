@@ -1,0 +1,6 @@
+{
+  "name": "Apex Drive",
+  "description": "A realistic 100-level car driving game featuring steering wheel control, gas and brake pedals, gear shifting, speedometer cockpit, dynamic traffic, and cloud-synced level progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
